@@ -23,3 +23,10 @@ a soviet vehicle with an artillery missile system, we don't know where the hell 
 it looks like a piece of junk that the new paradigm gave to the scavengers, or maybe it is a different tank from the body scorpion, what is especially weird is that the scavengers mixed 2 turrets in one, managing to use cannons together with lancer missiles
 ## Kirov
 Annoying and dangerous zeppelins, they are heavily armored and have an overwhelming amount of bombs, they are heavy and slow, but still dangerous
+# Upgraded Parts
+## Tracks & Halftracks
+Tracks will no longer only be used by the player's vehicles or tanks, now the scavengers saw it feasible to modify the civil cars to help in difficult terrain
+## Biplanes
+biplanes are new parts for vehicles, biplanes are made of less resistant materials such as wood or laminated metal, now you will see a Camper fly, even so it will be very fragile, even more than a helicopter
+## V8 Engines
+The v8 engine with improvements of all kinds are a new variant for light vehicles, now jeeps, or other small cars will be exaggeratedly fast, the only difference with an ordinary vehicle is the small engine block on the hood
